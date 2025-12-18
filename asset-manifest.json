@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/keyboard-on-fire/static/css/main.0f50355c.css",
+    "main.js": "/keyboard-on-fire/static/js/main.41bca4c4.js",
+    "static/js/453.d341bc30.chunk.js": "/keyboard-on-fire/static/js/453.d341bc30.chunk.js",
+    "index.html": "/keyboard-on-fire/index.html",
+    "main.0f50355c.css.map": "/keyboard-on-fire/static/css/main.0f50355c.css.map",
+    "main.41bca4c4.js.map": "/keyboard-on-fire/static/js/main.41bca4c4.js.map",
+    "453.d341bc30.chunk.js.map": "/keyboard-on-fire/static/js/453.d341bc30.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0f50355c.css",
+    "static/js/main.41bca4c4.js"
+  ]
+}

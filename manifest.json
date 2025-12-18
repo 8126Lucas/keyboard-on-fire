@@ -1,0 +1,8 @@
+{
+  "short_name": "KoF by Lucas",
+  "name": "Keyboard on Fire, by Lucas",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#ffffff"
+}
